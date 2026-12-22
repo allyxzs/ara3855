@@ -1,0 +1,33 @@
+{
+ "n": 3855,
+ "name": "Picture Routine Check",
+ "function": "accessibility evaluator for visual routines with a local checklist and exportable report",
+ "palette": "#93c5fd",
+ "layout": "orbit",
+ "port": 38550,
+ "defaults": [
+  22.0,
+  15.0,
+  4.0,
+  16.0
+ ],
+ "result": [
+  68.18,
+  7.0,
+  112.0,
+  57.14
+ ],
+ "inputs": [
+  "Checklist items checked",
+  "Items passing",
+  "Critical barriers found",
+  "Minutes to fix one item"
+ ],
+ "outputs": [
+  "Pass rate (%)",
+  "Items to fix",
+  "Estimated fix time (min)",
+  "Critical share of failures (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M84 14 A48 48 0 1 0 84 106 A38 38 0 1 1 84 14Z\" fill=\"#93c5fd\"/><circle cx=\"94\" cy=\"34\" r=\"5\" fill=\"#93c5fd\"/></svg>"
+}
